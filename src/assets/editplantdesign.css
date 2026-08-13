@@ -1,0 +1,15 @@
+.auth-card {
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 420px;
+    overflow: hidden;
+}
+
+.auth-header {
+    background: green;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
